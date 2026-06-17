@@ -21,6 +21,15 @@ const FeatureList: FeatureItem[] = [
     ),
   },
   {
+    title: '3Dプリンタ',
+    image: '/img/Bambu_A1.png',
+    description: (
+      <>
+        Bambu Lab A1
+      </>
+    ),
+  },
+  {
     title: 'レーザー加工機',
     image: '/img/AQLV-400.jpeg',
     description: (
