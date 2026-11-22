@@ -13,19 +13,10 @@ type FeatureItem = {
 const FeatureList: FeatureItem[] = [
   {
     title: '3Dプリンタ',
-    image: '/img/Bambu_P2S.jpeg',
+    image: '/img/Bambu_H3C.png',
     description: (
       <>
-        Bambu Lab P2S
-      </>
-    ),
-  },
-  {
-    title: '3Dプリンタ',
-    image: '/img/Bambu_A1.png',
-    description: (
-      <>
-        Bambu Lab A1
+        Bambu Lab H3C
       </>
     ),
   },
@@ -84,12 +75,21 @@ const FeatureList: FeatureItem[] = [
       </>
     ),
   },
-    {
+  {
     title: '小型ボール盤',
     image: '/img/DP2250R.jpeg',
     description: (
       <>
         <a href="https://www.toyoas.jp/products/category/drilling/detail.html?p=1140" target="_blank">REXON DP2250R</a><br />アルミのケースを加工する目的などに使用しています。
+      </>
+    ),
+  },
+  {
+    title: 'スペクトラムアナライザ',
+    image: '/img/Zeenko_ZS-407.jpg',
+    description: (
+      <>
+        <a href="https://www.tinysa.org/wiki/" target="_blank">tinySA Ultra+ ZS407</a><br />100kHz〜7.3GHzを測れる、4インチ画面のハンディ型スペクトラムアナライザ。信号発生器の機能も付いていて、USBでPCにつないで操作もできます。<br />10dBと30dBの減衰器もあります。
       </>
     ),
   },
