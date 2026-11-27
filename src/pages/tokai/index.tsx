@@ -29,7 +29,7 @@ function Header() {
     <header className={clsx('hero', styles.heroBanner)}>
       <div className="container">
         <Heading as="h1" className={styles.heroTitle}>
-          Fab Tokai
+          Fab Tokai コミュニティ
         </Heading>
         <p className={styles.heroSubtitle}>
           東海地方のFab LabによるFab Academyのためのグループ
@@ -43,10 +43,10 @@ function AboutSection() {
   return (
     <section className={styles.section}>
       <div className="container">
-        <Heading as="h2" className={styles.sectionTitle}>Fab Tokaiとは</Heading>
+        <Heading as="h2" className={styles.sectionTitle}>Fab Tokai コミュニティとは</Heading>
         <div className={styles.content}>
           <p>
-            Fab Tokaiは、東海地方のFab Lab（FABLAB HamamatsuとFabLab Nagoya）で作ったグループです。
+            Fab Tokai コミュニティは、東海地方のFab Lab（FABLAB HamamatsuとFabLab Nagoya）で作ったグループです。
             Fab Academyの告知と開講のために活動しています。
           </p>
           <p>
@@ -107,8 +107,8 @@ function FabAcademySection() {
 export default function Tokai(): ReactNode {
   return (
     <Layout
-      title="Fab Tokai"
-      description="Fab Tokaiは、東海地方のFab Lab（FABLAB HamamatsuとFabLab Nagoya）によるFab Academyのためのグループです。">
+      title="Fab Tokai コミュニティ"
+      description="Fab Tokai コミュニティは、東海地方のFab Lab（FABLAB HamamatsuとFabLab Nagoya）によるFab Academyのためのグループです。">
       <Header />
       <main>
         <AboutSection />
