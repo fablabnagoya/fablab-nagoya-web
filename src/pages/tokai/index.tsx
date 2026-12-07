@@ -46,8 +46,8 @@ function AboutSection() {
         <Heading as="h2" className={styles.sectionTitle}>Fab Tokai コミュニティとは</Heading>
         <div className={styles.content}>
           <p>
-            Fab Tokai コミュニティは、東海地方のFab Lab（FABLAB HamamatsuとFabLab Nagoya）で作ったグループです。
-            Fab Academyの告知と開講のために活動しています。
+            Fab Tokai コミュニティは、MITのニール・ガーシェンフェルド教授による(ほぼ)あらゆるものをつくるためのオンライン講義、
+            Fab Academyを開講しているファブラボ浜松と名古屋によるコミュニティです。
           </p>
           <p>
             メンバーを募集するコミュニティではありません。
@@ -90,8 +90,13 @@ function FabAcademySection() {
         <Heading as="h2" className={styles.sectionTitle}>Fab Academy</Heading>
         <div className={styles.content}>
           <p>
-            Fab Academyは、毎週新しいプロジェクトを計画・実行しながらラピッドプロトタイピングを学ぶ、
-            実践的な学習プログラムです。受講の申し込みはFab AcademyのWebサイトから行います。
+            Fab Academyの講義は、毎週水曜日にオンラインで行われます。
+            前半の90分は、受講生が前の週の課題を英語で発表します。
+            後半の90分は、その週の講義です。
+          </p>
+          <p>
+            課題は、それぞれのファブラボでレーザー加工機や3Dプリンタなどのデジタル工作機械を使って制作します。
+            受講の申し込みはFab AcademyのWebサイトから行います。
           </p>
         </div>
         <div className={styles.banner}>

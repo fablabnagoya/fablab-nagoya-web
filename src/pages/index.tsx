@@ -70,11 +70,6 @@ function FabAcademySection() {
     <section className={styles.academySection}>
       <div className="container">
         <Heading as="h2" className={styles.sectionTitle}>Fab Academy</Heading>
-        <div className={styles.statusBox}>
-          <p>
-           Fab Academy 2026の募集は終了しています。来期の応募受付は2026年9月1日開始予定です。
-          </p>
-        </div>
         <div className={styles.academyBanner}>
           <a href="https://fabacademy.org/" target="_blank" rel="noopener noreferrer">
             <img
