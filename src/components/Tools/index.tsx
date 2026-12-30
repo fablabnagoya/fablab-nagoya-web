@@ -93,6 +93,15 @@ const FeatureList: FeatureItem[] = [
       </>
     ),
   },
+  {
+    title: '恒温槽',
+    image: '/img/ESPEC_SU-241.jpg',
+    description: (
+      <>
+        ESPEC SU-241<br />-40℃〜+150℃の温度環境をつくれる、卓上型の小型環境試験器。内寸は幅300×高さ300×奥行250mm（約22.5L）。電子機器などの低温・高温での動作確認に使えます。
+      </>
+    ),
+  },
 ];
 
 function Feature({title, image, description}: FeatureItem) {
