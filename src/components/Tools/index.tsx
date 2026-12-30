@@ -102,6 +102,15 @@ const FeatureList: FeatureItem[] = [
       </>
     ),
   },
+  {
+    title: 'ボアスコープ',
+    image: '/img/Teslong_TD500.jpg',
+    description: (
+      <>
+        Teslong TD500<br />5インチIPS液晶モニター付きの工業用内視鏡。直径6.2mmのプローブの先端を2方向に曲げられ、1080Pのカメラで機械の内部や壁の中など、直接見えない場所を確認できます。
+      </>
+    ),
+  },
 ];
 
 function Feature({title, image, description}: FeatureItem) {
